@@ -1,0 +1,6 @@
+﻿node_modules/
+backend/.env
+backend/kpi.db
+frontend/dist/
+backend/node_modules/
+frontend/node_modules/
